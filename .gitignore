@@ -1,0 +1,12 @@
+# txt file
+*.txt
+# images
+*.png
+*.jpg
+
+# log files
+*.log
+# temporary files
+*.rtf
+
+
